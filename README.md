@@ -4,7 +4,7 @@
 
 Name: Ilgın Gülünay · Student No: 240404009 · GitHub: ilginnn123
 Unity version: 6000.3.11f1
-Figma board: \[FIGMA LINK]
+Figma board: https://www.figma.com/design/Mrf2A6dZuBGfJHe3UWWPyM/JellyCatch-UI-Board?node-id=0-1&t=h7jGWUUPAjU0XjtX-1
 Gameplay video: `Video/Ilgin-Gulunay-Gameplay.mp4`
 
 ## 1\. Concept
