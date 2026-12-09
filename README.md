@@ -60,7 +60,7 @@ Video/       Ilgin-Gulunay-Gameplay.mp4
 |#|Screen|What's on it|Goes to|Status|
 |-|-|-|-|-|
 |1|Splash|Logo, loading bar|Main Menu (auto)|Planned|
-|2|Main Menu|Title, Play, Settings, Quit|Game, Settings|Planned|
+|2|Main Menu|Title, Play, Settings, Quit|Game, Settings|Done|
 |3|Settings|Volume slider, music toggle, quality dropdown, Back|Main Menu / Pause|Planned|
 |4|Game HUD|Score, time, lives, Pause button|Pause, Game Over|Planned|
 |5|Pause|Resume, Settings, Main Menu|Game, Settings, Main Menu|Planned|
@@ -74,8 +74,8 @@ At least 5 different effects across the project.
 
 |#|Where|Effect|Trigger|DOTween|Status|
 |-|-|-|-|-|-|
-|1|Main Menu buttons|Punch scale|Click|DOPunchScale|Planned|
-|2|Title|Breathing|Always (loop)|DOScale + Yoyo|Planned|
+|1|Main Menu buttons|Punch scale|Click|DOPunchScale|Done|
+|2|Title|Breathing|Always (loop)|DOScale + Yoyo|Done|
 |3|Splash bar|Fill, then punch|Scene start|DOFillAmount, DOPunchScale|Planned|
 |4|Score text|Pop|Score changes|DOPunchScale|Planned|
 |5|Game Over panel|Scale in + fade|Game ends|DOScale, DOFade|Planned|
