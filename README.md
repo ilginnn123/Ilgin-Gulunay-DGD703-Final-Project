@@ -38,6 +38,7 @@ Jelly Catch is a small 3D arcade game. The player controls a jelly cube that sli
 |Colours|#2A1650 (background, deep grape), #FF4F9A (buttons, bubblegum pink), #FFD93D (accent, sunny yellow), #3DE0C5 (highlight, mint), #FFFFFF (text)|
 |Button style|very rounded, 9-sliced, thick dark outline (#1B0B3A), soft drop shadow, white bold text|
 |Reference resolution|1920 × 1080, Match 0.5|
+|Settings window|#3B2270 (panel), same outline and rounded style as the buttons|
 
 ## 6\. Project Structure
 
@@ -59,9 +60,9 @@ Video/       Ilgin-Gulunay-Gameplay.mp4
 
 |#|Screen|What's on it|Goes to|Status|
 |-|-|-|-|-|
-|1|Splash|Logo, loading bar|Main Menu (auto)|Planned|
+|1|Splash|Logo, loading bar|Main Menu (auto)|Done|
 |2|Main Menu|Title, Play, Settings, Quit|Game, Settings|Done|
-|3|Settings|Volume slider, music toggle, quality dropdown, Back|Main Menu / Pause|Planned|
+|3|Settings|Volume slider, music toggle, quality dropdown, Back|Main Menu / Pause|Done|
 |4|Game HUD|Score, time, lives, Pause button|Pause, Game Over|Planned|
 |5|Pause|Resume, Settings, Main Menu|Game, Settings, Main Menu|Planned|
 |6|Game Over / Win|Result, score, Restart, Main Menu|Game, Main Menu|Planned|
@@ -76,9 +77,12 @@ At least 5 different effects across the project.
 |-|-|-|-|-|-|
 |1|Main Menu buttons|Punch scale|Click|DOPunchScale|Done|
 |2|Title|Breathing|Always (loop)|DOScale + Yoyo|Done|
-|3|Splash bar|Fill, then punch|Scene start|DOFillAmount, DOPunchScale|Planned|
+|3|Splash bar|Fill, then punch|Scene start|DOFillAmount, DOPunchScale|Done|
 |4|Score text|Pop|Score changes|DOPunchScale|Planned|
 |5|Game Over panel|Scale in + fade|Game ends|DOScale, DOFade|Planned|
+|6|Splash logo|Pop-in (scale up + fade in)|Scene start|DOScale (OutBack), alpha tween|Done|
+|7|Settings panel|Pop open, faster close|Settings / Back button|DOScale, DOFade|Done|
+|8|Splash exit|Screen fades out|Bar full|DOFade|Done|
 
 ## 9\. Playtest
 
