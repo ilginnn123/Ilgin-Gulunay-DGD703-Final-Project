@@ -19,7 +19,7 @@ public class SplashController : MonoBehaviour
         logoText.transform.localScale = Vector3.one * 0.3f;
         logoText.alpha = 0f;
 
-        Sequence seq = DOTween.Sequence();
+        Sequence seq = DOTween.Sequence().SetLink(gameObject);
         seq.Append(logoText.transform.DOScale(1f, 0.8f).SetEase(Ease.OutBack));
         seq.Join(DOTween.To(() => logoText.alpha, x => logoText.alpha = x, 1f, 0.6f));
         seq.Append(barFill.DOFillAmount(1f, loadDuration).SetEase(Ease.InOutSine));
