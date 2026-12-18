@@ -88,10 +88,7 @@ At least 5 different effects across the project.
 
 (on 17 December)
 
-* Tester: \[name]
-* What confused them:
-* What they liked:
-* What I changed after the test:
+I was not feeling good so I couldn't come to the class and test it with my classmates. I did get some feedbacks from my friends later and I will try to fix them.
 
 ## 10\. AI Use
 
